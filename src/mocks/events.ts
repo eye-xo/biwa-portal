@@ -1,0 +1,48 @@
+import type { Event } from "@/types";
+
+export const events: Event[] = [
+  {
+    id: "evt-1",
+    title: "BIWA NCR Quarterly Mixer",
+    type: "Networking",
+    description: "An evening of cross-Alliance networking for all NCR members and their invited guests. Curated introductions and a keynote on referral-led growth.",
+    location: "The Leela Ambience, Gurugram",
+    startAt: "2026-07-03T18:30:00Z",
+    endAt: "2026-07-03T21:30:00Z",
+    costMembers: 0,
+    costNonMembers: 1500,
+  },
+  {
+    id: "evt-2",
+    title: "BIWA University: Mastering the One-to-One",
+    type: "Learning",
+    description: "A hands-on workshop on running high-conversion one-to-one meetings. Earns 2 Learning Credits.",
+    location: "Online · BIWA Live",
+    startAt: "2026-06-28T11:00:00Z",
+    endAt: "2026-06-28T13:00:00Z",
+    costMembers: 0,
+    costNonMembers: 999,
+  },
+  {
+    id: "evt-3",
+    title: "Founders' Dinner — West Region",
+    type: "Community",
+    description: "An intimate dinner for founders across the Meridian and West-region Alliances. Limited seats.",
+    location: "The Taj Lands End, Mumbai",
+    startAt: "2026-07-10T20:00:00Z",
+    endAt: "2026-07-10T23:00:00Z",
+    costMembers: 2500,
+    costNonMembers: 4000,
+  },
+  {
+    id: "evt-4",
+    title: "Annual BIWA Leaders Conclave 2026",
+    type: "Conference",
+    description: "The flagship national gathering — keynotes, awards, and the BIWA Referral Champions ceremony. Open to all members.",
+    location: "JW Marriott, New Delhi",
+    startAt: "2026-09-19T09:00:00Z",
+    endAt: "2026-09-20T18:00:00Z",
+    costMembers: 5000,
+    costNonMembers: 9000,
+  },
+];

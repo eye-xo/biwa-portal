@@ -1,0 +1,60 @@
+import type { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "tst-1",
+    fromMemberId: "mem-Jashan",
+    toMemberId: "mem-ujjwal",
+    body: "Ujjwal rebuilt our firm's website and lead funnel — enquiries tripled in a quarter. A genuine giver who refers before he asks.",
+    createdAt: "2026-04-02T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-2",
+    fromMemberId: "mem-aarzoo",
+    toMemberId: "mem-ujjwal",
+    body: "Every referral Ujjwal has sent me has converted. He understands what a quality introduction actually looks like.",
+    createdAt: "2026-03-15T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-3",
+    fromMemberId: "mem-neeraj",
+    toMemberId: "mem-ujjwal",
+    body: "Our Alliance runs better because of Ujjwal's leadership. Organised, generous, and always prepared.",
+    createdAt: "2026-02-20T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-4",
+    fromMemberId: "mem-ujjwal",
+    toMemberId: "mem-Jashan",
+    body: "Jashan untangled a messy cap table for one of my referrals overnight. The client closed their round a week early.",
+    createdAt: "2026-04-10T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-5",
+    fromMemberId: "mem-shakti",
+    toMemberId: "mem-Jashan",
+    body: "Sharp, responsive, and proactive. Jashan flags risks before they become problems.",
+    createdAt: "2026-03-01T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-6",
+    fromMemberId: "mem-ujjwal",
+    toMemberId: "mem-aarzoo",
+    body: "Aarzoo delivered a flawless office refit for a client I referred. On time, on budget, beautiful result.",
+    createdAt: "2026-05-22T10:00:00Z",
+    displayOnProfile: true,
+  },
+  {
+    id: "tst-7",
+    fromMemberId: "mem-gaurav",
+    toMemberId: "mem-neeraj",
+    body: "Neeraj found our firm the perfect office in record time and negotiated hard on our behalf.",
+    createdAt: "2026-02-08T10:00:00Z",
+    displayOnProfile: true,
+  },
+];
